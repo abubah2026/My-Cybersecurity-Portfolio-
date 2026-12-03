@@ -1,0 +1,47 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File: images/image:feature-desing.jpg,images/images:feature-song.jpg,images/Images:hero-2.JPG,images/Images: hero-3.JPG,images/technology.JPG
+Tool: Google Gemini
+Prompt:creat diferent images that is releated to IT, Cybersecurity. 
+
+File: images/ multimedia-image.jpg
+Tool: Google Gemini
+Prompt: create images that are releated to IT  
+
+File: media/ song.mp4
+Tool: Suno AI 
+Prompt: create a song about my jounrny in to IT, Cybersecurity.
+
+File: media/ video.mp4 
+Tool: Canva 
+Prompt: create video of a boy dreaming to have a career in IT, Cybersecurity.  
+
+MEDIA SOURCES
+-------------
+What it is: video
+  File: media/ video.mp4 
+  Source: Canva
+  URL:https://ww.Canva.com 
+  License: Canva Free Content License 
+
+Font
+  Name:
+  Source:   Google Fonts
+  URL:
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT 
